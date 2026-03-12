@@ -12,28 +12,6 @@ I am a passionate developer who enjoys building modern web applications, designi
 * 🧠 Always learning new technologies and improving problem-solving skills
 * 🌍 Interested in building impactful digital products
 
-🛠️ Tech Stack
-Languages & Tools
-
-* 💻 JavaScript, PHP, Python, R
-* 📊 Tableau, Data Analysis
-* 🗄️ MySQL, Database Design
-* 📱 Flutter, Application Development
-* 🌐 HTML, CSS, Bootstrap
-
-📊 What I Do
-
-* Build full stack web applications
-* Develop modern Application frontends
-* Analyze data and create interactive dashboards
-* Work on real-world problem solving projects
-
-📈 Goals
-
-* Build advanced data-driven applications
-* Contribute to impactful tech projects
-* Work with top technology companies
-
 📫 Connect With Me
 
 * GitHub: https://github.com/yazdan135
